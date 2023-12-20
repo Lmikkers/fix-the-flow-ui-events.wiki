@@ -7,6 +7,8 @@ Ik ben begonnen met het bekijken van de materialen hieronder en dat heeft mij ge
 
 > Dubbel Click
 
+> Key down
+
 > Long press
 
 > DeviceMotionEvent
