@@ -3,7 +3,7 @@
 Ik ben begonnen met het bekijken van de materialen hieronder en dat heeft mij geholpen om onderzoek te doen naar javascript en UI Events. Voor de buttons wil ik met verschillende Events zorgen dat de kleur veranderd. 
 
 **UI Events:**
-> Click
+> Click ✅
 
 > Dubbel Click
 
