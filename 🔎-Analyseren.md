@@ -5,13 +5,13 @@ Ik ben begonnen met het bekijken van de materialen hieronder en dat heeft mij ge
 **UI Events:**
 > Click ✅
 
-> Dubbel Click
+> Dubbel Click ✅
 
-> Key down
+> Key down ✅
 
-> Long press
+> Long press ❌
 
-> DeviceMotionEvent
+> DeviceMotionEvent ⁉️
 
 
 
