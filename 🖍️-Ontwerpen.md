@@ -1,6 +1,5 @@
 ### Ontwerpen
-
-Onderzoek hoe je de interactie zou kunnen maken met CSS en JavaScript. Als je helemaal zonder ideeën zit kunnen onderstaande bronnen helpen.
+Ik heb een schets gemaakt van een contact button, wanneer je er over hovert zie je een animatie, zodat de gebruiker weet dat hij/zij de button kan aanklikken en interactief is.
 
 #### Aanpak
 
@@ -9,6 +8,9 @@ Onderzoek hoe je de interactie zou kunnen maken met CSS en JavaScript. Als je he
 
 
 3. Maak een breakdown om te onderzoeken welke JS en CSS je nodig hebt.
+<img width='650' src='https://github.com/Lmikkers/fix-the-flow-ui-events/assets/94455811/977e4418-01d5-475a-86a3-0b19c78641b7'>
+
+
 
 #### Materiaal
 
