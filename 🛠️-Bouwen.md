@@ -50,15 +50,15 @@ Daarna heb ik een functie gemaakt die de class toevoegt aan de button. Ik voeg d
 
 ### JS
 ```
-// Button 6 turn 
+// Button 6 turn, wanneer er op de 6e button geklikt wordt start de turnButton functie
 let buttonSix = document.querySelector('a:nth-of-type(6)')
 
 
 buttonSix.addEventListener('click', turnButton)
 
 function turnButton() {
-  console.log('turn contact');
-  this.classList.toggle('turnContact')
+  console.log('turn contact'); // test zodat ik weet of het werkt
+  this.classList.toggle('turnContact') // toggle de class zodat wanneer je er nog een keer op klikt de class weer verdwijnt
 }
 
 // End button 6 turn
