@@ -1,11 +1,19 @@
 #### Aanpak
 
-1. (Eerste keer) Fork deze repository naar jouw eigen GitHub account;
-2. Bedenk een interactie die aan de beurt is, kies het UI event waarop deze interactie moet plaatsvinden;
-3. Bepaal de stappen die je neemt bij ontwerpen, bouwen, integreren en testen. Gebruik onderstaande bronnen om grip te krijgen op wat je aan het doen bent. 
+Ik ben begonnen met het bekijken van de materialen hieronder en dat heeft mij geholpen om onderzoek te doen naar javascript en UI Events. Voor de buttons wil ik met verschillende Events zorgen dat de kleur veranderd. 
+
+**UI Events:**
+> Click
+
+> Dubbel Click
+
+> Long press
+
+> DeviceMotionEvent
+
+
 
 #### Materiaal
-
 - Video: [… if you only know one thing about JavaScript … @ CSS-Tricks](https://css-tricks.com/video-screencasts/150-hey-designers-know-one-thing-javascript-recommend/)
 - Guide: [Mouse Events in Javascript @ Kirupa](https://www.kirupa.com/html5/mouse_events_in_javascript.htm)
 - Guide: [Working with the Keyboard @ Kirupa](https://www.kirupa.com/html5/keyboard_events_in_javascript.htm)
