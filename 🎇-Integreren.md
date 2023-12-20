@@ -3,10 +3,14 @@
 Ik heb per UI Event een commit uitgevoerd met daarin de naam van het event, zoals dbl click > Dubbel click en daarbij heb ik beschreven in het kort wat ik precies heb gedaan. 
 Dit is handig, zodat ik altijd nog terug kan naar die versie, bv als er iets fout is gegaan.
 
-Zie voorbeeld:
+**Zie voorbeeld:**
+
+<img width="700" alt="image" src="https://github.com/Lmikkers/fix-the-flow-ui-events/assets/94455811/99be512f-76c2-494a-88e6-6b44410089b8">
 
 
-De eerste 3 UI Events gingen best goed. (**Click, dubbel click en key down**). Voor de key down, moest ik alleen even op onderzoek gaan, want die ken ik nog niet. Bron: [https://developer.mozilla.org/en-US/docs/Web/API/Element/keydown_event](https://developer.mozilla.org/en-US/docs/Web/API/Element/keydown_event)
+De eerste 3 UI Events gingen best goed. (**Click, dubbel click en key down**). Voor de key down, moest ik alleen even op onderzoek gaan, want die kende ik nog niet. 
+
+Bron: [https://developer.mozilla.org/en-US/docs/Web/API/Element/keydown_event](https://developer.mozilla.org/en-US/docs/Web/API/Element/keydown_event)
 
 Voor de Long press, ben ik er niet uitgekomen, kon ook niet echt iets vinden online wat ik kon gebruiken. 
 
