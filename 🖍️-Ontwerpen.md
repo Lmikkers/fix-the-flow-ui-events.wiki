@@ -5,6 +5,9 @@ Onderzoek hoe je de interactie zou kunnen maken met CSS en JavaScript. Als je he
 #### Aanpak
 
 1. Maak eerst een snelle schets van de interactie en feedback/forward die je de gebruiker wilt geven;
+<img width='650' src='https://github.com/Lmikkers/fix-the-flow-ui-events/assets/94455811/ef8b7326-0b76-4f6b-8e69-6bb460c862fb'>
+
+
 3. Maak een breakdown om te onderzoeken welke JS en CSS je nodig hebt.
 
 #### Materiaal
