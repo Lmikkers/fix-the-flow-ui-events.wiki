@@ -1,20 +1,66 @@
 ### Bouwen
 
-Implementeer de interactie door `/assets/script/main.js` en `/assets/style/style.css` aan te vullen met jouw code. N.B.: Denk telkens na over een nieuwe `.class` en variabelen namen zodat je eerder gemaakte code niet breekt!
+Hier laat ik zien hoe ik mijn eigen bedachte button heb gemaakt, de turn button. 
 
-#### Aanpak
+Voor de CSS heb ik een class aan gemaakt '.turnContact' en die heb ik gelinkt aan de JS. Ik heb eerst in de JS de van de 6e button een let gemaakt, zodat de selector weet welke button ik wil selecteren. Dit heb ik geselecteerd met `:nth-of-type(6)`, daarmee lees ik de 6e a van html uit.
 
-##### In HTML & CSS
+Daarna heb ik een functie gemaakt die de class toevoegt aan de button. Ik voeg daarna een event listener toe met click, zodat wanneer ik op de button click de functie `turnButton` wordt uitgelezen en daarmee wordt de class `.turnContact` erop gezet.
 
-1. Voeg tijdelijk een nieuwe class die de interactie goed beschrijft (bijvoorbeeld *bibberen*) toe aan een HTML element;
-2. Schrijf in CSS de regels om de interactie werkend te maken;
-3. Haal de tijdelijke class weer weg uit de HTML.
 
-##### In JavaScript
 
-1. Bedenk een naam die nog niet in gebruik is en declareer die met `let`;
-2. Selecteer met JavaScript het juiste element uit de DOM met behulp van `document.querySelector()`;
-3. Gebruik in JavaScript `naam.addEventListener()` om een event aan een element te koppelen;
-4. Gebruik in JavaScript `naam.classList.toggle()` om een andere class aan een element toe te voegen.
 
-ProTip: Gebruik bij elke stap `console.log()` om te controleren of alles werkt zoals je verwacht dat het werkt.
+### CSS
+
+```
+.turnContact {
+  background-color: aqua;
+  color: var(--secondary);
+  animation-name: turn;
+  animation-timing-function: cubic-bezier(0.28, 0.84, 0.42, 1);
+  animation-duration: 1.2s;
+  animation-iteration-count: 1;
+}
+
+@keyframes turn {
+  0% {
+    transform: scale(1) ;
+  }
+  10% {
+    transform: scale(1.1) rotate(30deg) ;
+  }
+  30% {
+    transform: scale(1.2)  rotate(-10deg);
+  }
+  50% {
+    transform: scale(1.2) rotate(20deg)  ;
+  }
+  /* 57% {
+    transform: scale(1, 1) rotate(-5deg);
+  } */
+  64% {
+    transform: scale(1.2) rotate(-10deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+```
+
+
+### JS
+```
+// Button 6 turn 
+let buttonSix = document.querySelector('a:nth-of-type(6)')
+
+
+buttonSix.addEventListener('click', turnButton)
+
+function turnButton() {
+  console.log('turn contact');
+  this.classList.toggle('turnContact')
+}
+
+// End button 6 turn
+
+```
