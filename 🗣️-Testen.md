@@ -1,13 +1,9 @@
 ### Testen
 
-Test in een browser of de versie die je net online gezet hebt ook via GitHub Pages werkt.
+Ik heb de browset getest of de versie die ik online heb gezet of die ook werkt op GitHub Pages. 
 
-#### Aanpak
+[https://lmikkers.github.io/fix-the-flow-ui-events](https://lmikkers.github.io/fix-the-flow-ui-events)
 
-1. Open jouw repository via de directe link;
-2. Check of alles werkt;
-3. Vergelijk jouw implementatie even met een klasgenoot;
-4. Schrijf heel kort op wat je opviel bij het testen.
 
 ## Definition of done
 
