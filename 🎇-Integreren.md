@@ -15,8 +15,8 @@ Device Motion Event, heb ik ongeveer op dezelfde manier als keydown opgelost, al
 Dit is de code die ik er voor heb gebruikt:
 
 
-
-`let buttonFive = document.querySelector('a:nth-of-type(5)')
+```
+let buttonFive = document.querySelector('a:nth-of-type(5)')
 
 
 buttonFive.addEventListener("devicemotion", (event) => {});
@@ -24,7 +24,8 @@ buttonFive.addEventListener("devicemotion", (event) => {});
 ondevicemotion = (event) => {
   console.log('device is motion');
   buttonFive.classList.toggle('changeBackground');
-}; `
+}; 
+```
 
 #### Bronnen
 [https://css-tricks.com/video-screencasts/150-hey-designers-know-one-thing-javascript-recommend/](https://css-tricks.com/video-screencasts/150-hey-designers-know-one-thing-javascript-recommend/)
