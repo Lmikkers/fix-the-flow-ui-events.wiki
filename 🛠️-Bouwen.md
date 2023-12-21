@@ -34,9 +34,6 @@ Daarna heb ik een functie gemaakt die de class toevoegt aan de button. Ik voeg d
   50% {
     transform: scale(1.2) rotate(20deg)  ;
   }
-  /* 57% {
-    transform: scale(1, 1) rotate(-5deg);
-  } */
   64% {
     transform: scale(1.2) rotate(-10deg);
   }
